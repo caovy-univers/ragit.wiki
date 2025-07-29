@@ -19,17 +19,29 @@ OCR-processed texts from Wikisource:
 2. [Nam Phong, vol. 1, n°2](https://vi.wikisource.org/wiki/Nam_Phong_t%E1%BA%A1p_ch%C3%AD/Quy%E1%BB%83n_I/S%E1%BB%91_2/T%E1%BB%B1-v%E1%BB%B1ng)
 
 Digitized collections from Nguoiviet:
+
 [Nam Phong, vol. 1, n°1](https://issuu.com/nvthuvien/docs/q01_tv_001-006_t001?mode=window&viewMode=doublePage)
+
 [Nam Phong, vol. 1, n°2](https://issuu.com/nvthuvien/docs/q01_tv_001-006_t002?mode=window&viewMode=doublePage)
+
 [Nam Phong, vol. 1, n°3](https://issuu.com/nvthuvien/docs/q01_tv_001-006_t003?mode=window&viewMode=doublePage)
+
 [Nam Phong, vol. 1, n°4](https://issuu.com/nvthuvien/docs/q01_tv_001-006_t004?mode=window&viewMode=doublePage)
+
 [Nam Phong, vol. 1, n°5](https://issuu.com/nvthuvien/docs/q01_tv_001-006_t005?mode=window&viewMode=doublePage)
+
 [Nam Phong, vol. 1, n°6](https://issuu.com/nvthuvien/docs/q01_tv_001-006_t006?mode=window&viewMode=doublePage)
+
 [Nam Phong, vol. 2, n°7](https://issuu.com/nvthuvien/docs/q02_tv_007-012_t007?mode=window&viewMode=doublePage)
+
 [Nam Phong, vol. 2, n°8](https://issuu.com/nvthuvien/docs/q02_tv_007-012_t008?mode=window&viewMode=doublePage)
+
 [Nam Phong, vol. 2, n°9](https://issuu.com/nvthuvien/docs/q02_tv_007-012_t009?mode=window&viewMode=doublePage)
+
 [Nam Phong, vol. 2, n°10](https://issuu.com/nvthuvien/docs/q02_tv_007-012_t0010?mode=window&viewMode=doublePage)
+
 [Nam Phong, vol. 3, n°13](https://issuu.com/nvthuvien/docs/q02_tv_007-012_t0013?mode=window&viewMode=doublePage)
+
 [Nam Phong, vol. 3, n°14](https://issuu.com/nvthuvien/docs/q02_tv_007-012_t0014?mode=window&viewMode=doublePage)
 
 
