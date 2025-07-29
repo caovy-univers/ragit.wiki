@@ -38,11 +38,11 @@ Digitized collections from Nguoiviet:
 
 [Nam Phong, vol. 2, n°9](https://issuu.com/nvthuvien/docs/q02_tv_007-012_t009?mode=window&viewMode=doublePage)
 
-[Nam Phong, vol. 2, n°10](https://issuu.com/nvthuvien/docs/q02_tv_007-012_t0010?mode=window&viewMode=doublePage)
+[Nam Phong, vol. 2, n°10](https://issuu.com/nvthuvien/docs/q02_tv_007-012_t010?mode=window&viewMode=doublePage)
 
-[Nam Phong, vol. 3, n°13](https://issuu.com/nvthuvien/docs/q02_tv_007-012_t0013?mode=window&viewMode=doublePage)
+[Nam Phong, vol. 3, n°13](https://issuu.com/nvthuvien/docs/q03_tv_013-018_t013?mode=window&viewMode=doublePage)
 
-[Nam Phong, vol. 3, n°14](https://issuu.com/nvthuvien/docs/q02_tv_007-012_t0014?mode=window&viewMode=doublePage)
+[Nam Phong, vol. 3, n°14](https://issuu.com/nvthuvien/docs/q03_tv_013-018_t014?mode=window&viewMode=doublePage)
 
 
 
